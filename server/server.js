@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 const connectDB = require('./config/db');
 const express = require('express');
 const http = require('http');
